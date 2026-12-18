@@ -14,7 +14,6 @@
   - [[#пластик][Пластик]]
   - [[#новые-настольные-игры][Новые настольные игры]]
   - [[#одежда][Одежда]]
-  - [[#наушники][Наушники]]
   - [[#постельное-бельё][Постельное бельё]]
 - [[#wishlist][Wishlist]]
   - [[#эмалированные-миски-для-супа][Эмалированные миски для супа]]
@@ -22,7 +21,9 @@
   - [[#растения][Растения]]
   - [[#выращивание-зелени-на-балконе][Выращивание зелени на балконе]]
   - [[#босоногая-обувь][Босоногая обувь]]
+  - [[#утяжелённое-одеяло-180200][Утяжелённое одеяло 180×200]]
   - [[#электроодеяло-90180][Электроодеяло 90×180]]
+  - [[#очиститель-воздуха-с-hepa-фильтром][Очиститель воздуха с HEPA-фильтром]]
   - [[#напольное-зеркало][Напольное зеркало]]
   - [[#стеклянный-проливной-чайник][Стеклянный проливной чайник]]
   - [[#переходник-usb-c--ethernet-1-гбитс][Переходник USB-C → Ethernet 1 Гбит/с]]
@@ -33,6 +34,7 @@
   - [[#сыворотки-для-лица][Сыворотки для лица]]
   - [[#витамины-и-добавки][Витамины и добавки]]
   - [[#украшения][Украшения]]
+  - [[#полноразмерные-наушники][Полноразмерные наушники]]
   - [[#абонемент-в-фитнес-клуб][Абонемент в фитнес-клуб]]
   - [[#акустическая-гитара][Акустическая гитара]]
   - [[#умный-дом][Умный дом]]
@@ -54,7 +56,6 @@
 ** Одежда
 Обувь не в счёт, см. [[#босоногая-обувь][Босоногая обувь]]
 
-** Наушники
 ** Постельное бельё
 * Wishlist
 ** Эмалированные миски для супа
@@ -80,10 +81,26 @@
 - Длина стельки — 27 см, ширина — 10 см
   Лучше подбирать по таблице размеров бренда, а не по номеру размера: у брендов размеры сильно отличаются
 
+** Утяжелённое одеяло 180×200
+- Вес 5–7 кг
+- Наполнитель — стеклянные гранулы, не пластиковые
+- Простёган на квадраты, чтобы наполнитель не сбивался в одну сторону
+- Со съёмным пододеяльником из натуральной ткани: само одеяло тяжело стирать
+
 ** Электроодеяло 90×180
 - С автоотключением по таймеру
 - Несколько режимов нагрева
 - Плюс, если подключается к умному дому
+
+** Очиститель воздуха с HEPA-фильтром
+- Производительность (CADR) от 250 м³/ч
+- Фильтр класса *H13*: надписи «HEPA-type» или «HEPA-like» означают более слабый фильтр
+- Тихий на минимальной скорости: до 30–35 дБ, чтобы работал ночью
+- Без ионизатора и «плазмы», они могут выделять озон. Или чтобы их можно было выключить
+- С механической кнопкой: после включения розетки он сам продолжает работать, тогда им можно управлять через умную розетку
+- Сменные фильтры к этой модели есть в продаже в России
+  Проверьте это перед покупкой: без новых фильтров через год он станет бесполезен
+- Плюс, если в комплекте есть запасной фильтр
 
 ** Напольное зеркало
 - Высота от 180 см
@@ -149,6 +166,11 @@
   - Только медицинская сталь, титан или золото
 Стиль на ваш вкус, можно что-то неочевидно квирное
 
+** Полноразмерные наушники
+- Sony WH-1000XM6, XM5, XM4, XM3
+- Soundcore Space Q45 или Anker Soundcore Space One Pro
+- Marshall Monitor III
+
 ** Абонемент в фитнес-клуб
 [[https://yandex.com/maps/org/fitnesmaniya/80457144636/?display-text=%D0%A4%D0%B8%D1%82%D0%BD%D0%B5%D1%81-%D0%BA%D0%BB%D1%83%D0%B1&ll=37.494137%2C55.658481&mode=search&reviews%5Baspect%5D=3502066508&sctx=ZAAAAAgBEAAaKAoSCcPzUrExwUJAEY9v7xr000tAEhIJxJWzd0ZbuT8RjUKSWb3DsT8iBgABAgMEBSgKOABA8a0HSAFiOnJlYXJyPXNjaGVtZV9Mb2NhbC9HZW91cHBlci9BZHZlcnRzL0N1c3RvbU1heGFkdi9FbmFibGVkPTFiOnJlYXJyPXNjaGVtZV9Mb2NhbC9HZW91cHBlci9BZHZlcnRzL0N1c3RvbU1heGFkdi9NYXhhZHY9MTViRHJlYXJyPXNjaGVtZV9Mb2NhbC9HZW91cHBlci9BZHZlcnRzL0N1c3RvbU1heGFkdi9SZWdpb25JZHM9WzEsMTAxNzRdYkByZWFycj1zY2hlbWVfTG9jYWwvR2VvdXBwZXIvQWR2ZXJ0cy9NYXhhZHZUb3BNaXgvTWF4YWR2Rm9yTWl4PTEwagJydZ0BzczMPaABAKgBAL0BDqYMsMIBUbyy%2BtyrAtz598yCAu2b7aIEpIau%2BpYGra2Fjd0Gj5esnOwD2cSPhgWkqrmKhgaox6m%2FwwG0ssr7xALamr%2F29AOGuor6iQK3kOuF3gPOu9brBoICGygoY2F0ZWdvcnlfaWQ6KDE4NDEwNzM2MykpKYoCCTE4NDEwNzM2M5ICAJoCDGRlc2t0b3AtbWFwc6oC5AExNDI1ODM1NDA2MTcsMjA1MTY0OTYyNTUsNzA4MTU5MjcxLDE0MTE1NjA4NTE5Miw2MDAzMTg0LDM4MDk1ODU2NTQxLDE0Njk0MjE1MTcwMSwxMDE5MDA3NzYzODcsNjA0MjkyNDQ2MywxNjkwODYyNTc5NTgsMjY4MTgzMjM2NTIsMjExNTA2NjU4NTk1LDkyMjc1MDU5MTQxLDczNjczMzE1MzkxLDg0OTU2NTY1ODk4LDY5NTE1OTQ4MTY5LDMxNTAzMTUxNDI4LDIxNDU1MDA0MjY4MywxODcyNjE2Mjc0OTPaAigKEgl9I7pnXb9CQBHXQvp22dNLQBISCQBQY3st6KU%2FEQC4XtODgpI%2F4AIB&sll=37.494137%2C55.658481&sspn=0.042787%2C0.018075&text=%7B%22text%22%3A%22%D0%A4%D0%B8%D1%82%D0%BD%D0%B5%D1%81-%D0%BA%D0%BB%D1%83%D0%B1%22%2C%22what%22%3A%5B%7B%22attr_name%22%3A%22category_id%22%2C%22attr_values%22%3A%5B%22184107363%22%5D%7D%5D%7D&z=15][ФитнесМания]], [[https://yandex.com/maps/213/moscow/?ll=37.486562%2C55.665503&mode=poi&poi%5Bpoint%5D=37.486749%2C55.666074&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D113233524306&z=14][NEF]] или [[https://yandex.com/maps/213/moscow/?ll=37.485629%2C55.652827&mode=poi&poi%5Bpoint%5D=37.482478%2C55.650771&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D1146834413&z=16][СССР]] у моего дома
 
@@ -156,6 +178,7 @@
 - Металлические струны
 - Тонкий и удобный гриф
 - Корпус дредноут
+  
 ** Умный дом
 Все устройства должны работать по *Zigbee*. Проверяйте это в описании: похожие устройства бывают на Wi-Fi, Bluetooth или Thread/Matter, такие не подойдут.
 Надёжнее всего проверить, есть ли модель в [[https://www.zigbee2mqtt.io/supported-devices/][списке устройств Zigbee2MQTT]].
